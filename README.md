@@ -1,4 +1,4 @@
-# terraform-aws-security-group [![Latest Release](https://img.shields.io/github/v/release/QIMA-Marketing/terraform-aws-security-group.svg)](https://github.com/QIMA-Marketing/terraform-aws-security-group/releases/latest)
+# terraform-aws-security-group
 
 ## Requirements
 
